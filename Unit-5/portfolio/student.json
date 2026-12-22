@@ -1,0 +1,9 @@
+{
+  "name": "Siddhi Verma",
+  "skills": [
+    { "title": "HTML", "detail": "Page structure" },
+    { "title": "CSS", "detail": "Layout and style" },
+    { "title": "JavaScript", "detail": "Interactivity" },
+    { "title": "GitHub", "detail": "Sharing code" }
+  ]
+}

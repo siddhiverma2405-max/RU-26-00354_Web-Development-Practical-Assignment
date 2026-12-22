@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+:root { --ink: #1b2a6b; --paper: #fbfdff; --grid: #d7e5f5; --red: #d9485f; --marker: #fff06a; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; padding: 16px; background: var(--ink); color: var(--ink);
+       font: 17px/1.7 'Atkinson Hyperlegible', Arial, sans-serif; }
+nav { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 8px; }
+nav a { background: var(--marker); color: var(--ink); text-decoration: none; font-weight: 700; padding: 4px 12px; border-radius: 0 0 10px 10px; }
+.page { position: relative; max-width: 720px; margin: auto; padding: 24px 24px 40px 56px; border-radius: 6px;
+        background-color: var(--paper);
+        background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+        background-size: 24px 24px; }
+.page::before { content: ""; position: absolute; top: 0; bottom: 0; left: 40px; border-left: 2px solid var(--red); }
+h1, h2 { font-family: 'Caveat', cursive; line-height: 1.1; margin: 0 0 8px; }
+h1 { font-size: clamp(3rem, 14vw, 5.5rem); transform: rotate(-2deg); }
+h2 { font-size: 2.4rem; }
+section { margin-top: 48px; scroll-margin-top: 60px; }
+a { color: var(--ink); }
+mark { background: linear-gradient(transparent 50%, var(--marker) 50%); color: inherit; }
+.note { font-family: 'Caveat', cursive; font-size: 1.5rem; color: var(--red); transform: rotate(-1.5deg); }
+.timeline { list-style: none; padding-left: 20px; border-left: 3px dashed var(--ink); }
+.timeline li { position: relative; margin-bottom: 20px; }
+.timeline li::before { content: ""; position: absolute; left: -28px; top: 8px; width: 13px; height: 13px; border-radius: 50%; background: var(--red); }
+.stickies { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 18px; }
+.stickies li { min-height: 120px; padding: 16px; background: var(--marker); font-weight: 700;
+               box-shadow: 3px 5px 8px rgba(27,42,107,.25); transform: rotate(-3deg); transition: transform .2s; }
+.stickies li:nth-child(even) { background: #ffc9d6; transform: rotate(2deg); }
+.stickies li:hover, .stickies li:focus { transform: rotate(0) scale(1.07); }
+.stickies span { display: block; margin-top: 12px; font-weight: 400; opacity: 0; transition: opacity .2s; }
+.stickies li:hover span, .stickies li:focus span { opacity: 1; }
+@media (max-width: 500px) { .page { padding-left: 34px; padding-right: 14px; } .page::before { left: 20px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <main class="page">
+    <header>
+      <h1 id="Siddhi Verma">Siddhi Verma</h1>
+      <p>Computer Science student, learning by building.</p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I like turning ideas into web pages. Right now I am <mark>learning HTML, CSS and JavaScript</mark> and building small projects.</p>
+      <p class="note">Currently curious about: game design</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li><b>B.Tech CSE</b><br>Rungta International Skills University (pursuing)</li>
+        <li><b>Class 12th</b><br>MBNS</li>
+        <li><b>Class 10th</b><br>Rotary International School</li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>Tap or hover a note.</p>
+      <ul class="stickies" id="skillList">
+        <li tabindex="0">HTML<span>Page structure</span></li>
+        <li tabindex="0">CSS<span>Layout and style</span></li>
+        <li tabindex="0">JavaScript<span>Interactivity</span></li>
+        <li tabindex="0">GitHub<span>Sharing code</span></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:siddhiverma2405@gmail.com">siddhiverma2405@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/siddhiverma-crypto">siddhiverma-crypto</a></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

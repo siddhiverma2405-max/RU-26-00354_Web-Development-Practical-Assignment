@@ -1,0 +1,2 @@
+body { font-family: Arial, sans-serif; max-width: 420px; margin: 20px auto; padding: 0 16px; }
+input:not([type=checkbox]), select { width: 100%; padding: 8px; margin: 4px 0 12px; box-sizing: border-box; }
